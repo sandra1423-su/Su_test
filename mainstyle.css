@@ -1,0 +1,741 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 10px 20px;
+  font-family: "Open Sans", sans-serif;
+  color: #241e1a;
+  background-color: #f5f1ea;
+}
+
+h2 {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-size: 1rem;
+  color: #da3a5f;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  color: #241e1a;
+}
+
+/* Menu style */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  background-color: #fffdf9;
+  border: 1px solid #d6cbb9;
+  border-radius: 8px;
+}
+
+nav .logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+nav .logo img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  background: transparent;
+  color: #241e1a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  display: block;
+  border-radius: 4px;
+
+}
+
+nav ul li a:hover {
+  background: #da3a5f;
+  color: #fff;
+}
+
+
+header {
+  background-image: url(images/hero-2.jpg);
+  height: 480px;
+  background-size: cover;
+  background-position: right 20%;
+  border-bottom: 14px solid #da3a5f;
+  position: relative;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.hero-box {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  width: 44%;
+  text-align: left;
+  background-color: rgba(248, 248, 247, 0.6);
+  padding: 18px 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-size: 2.2rem;
+  color: #da3a5f;
+  margin: 0 0 8px 0;
+  line-height: 1.15;
+}
+
+h1 span {
+  font-family: "Montserrat", sans-serif;
+  display: block;
+  font-size: 1.05rem;
+  color: #3a2618;
+  letter-spacing: 1px;
+  margin-top: 6px;
+}
+
+.hero-box p {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #241e1a;
+  margin-bottom: 14px;
+}
+
+.hero-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #e8a5b2;
+  color: #241e1a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  padding: 9px 18px;
+  border-radius: 4px;
+
+}
+
+.hero-btn:hover {
+  background: #da3a5f;
+  color: #fff;
+}
+
+
+
+/* Home three-column products */
+
+main {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 20px;
+}
+
+main section {
+  flex: 1 1 30%;
+  padding: 18px;
+  background-color: #fffdf9;
+
+  border: 1px solid #d6cbb9;
+  border-radius: 14px;
+}
+
+
+main section img {
+  width: 100%;
+  height: auto;
+
+  display: block;
+  margin-bottom: 15px;
+  border-radius: 10px;
+
+
+}
+
+main section p a {
+  color: #b8566c;
+  font-weight: 600;
+  text-decoration: none;
+
+}
+
+main section p a:hover {
+  color: #da3a5f;
+  text-decoration: underline;
+}
+
+
+/* Footer */
+footer {
+  padding: 25px 0 15px 0;
+}
+
+footer p {
+  font-size: 0.85rem;
+  background: #f2c2cc;
+  padding: 10px 15px;
+  margin: 0;
+  color: #241e1a;
+
+  text-align: center;
+  border-radius: 6px;
+
+}
+
+footer a {
+  color: #241e1a;
+}
+
+@media(max-width: 850px) {
+  header {
+    height: 420px;
+    background-position: right 15%;
+  }
+
+
+
+  .hero-box {
+    top: 22px;
+    left: 24px;
+    width: 48%;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  h1 span {
+    font-size: 0.95rem;
+  }
+
+
+  .hero-box p {
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  main section {
+    flex: 1 1 45%;
+  }
+}
+
+@media(max-width: 600px) {
+  nav {
+    gap: 8px;
+    padding: 8px 10px;
+
+  }
+
+  nav .logo img {
+    height: 30px;
+  }
+
+  nav ul {
+    gap: 2px;
+  }
+
+  nav ul li a {
+    padding: 6px 6px;
+    font-size: 0.8rem;
+  }
+
+  header {
+    height: auto;
+    background-image: url(images/hero-2.jpg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: top center;
+
+    background-color: #fffdf9;
+    border: 1px solid #d6cbb9;
+    border-bottom: 14px solid #e8a5b2;
+    padding: 58% 0 0 0;
+
+
+  }
+
+  .hero-box {
+    position: static;
+    width: 100%;
+
+    background-color: #fffdf9;
+    padding: 16px 18px 20px 18px;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+    margin-bottom: 6px;
+  }
+
+  h1 span {
+    font-size: 0.92rem;
+  }
+
+  .hero-box p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  main section {
+    flex: 1 1 100%;
+  }
+}
+
+
+/* Product page */
+main#product-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+main#product-page section {
+  flex: none;
+  width: 100%;
+  display: flex;
+  gap: 28px;
+  padding: 24px;
+  background-color: #fffdf9;
+  border: 1px solid #d6cbb9;
+  border-radius: 14px;
+
+
+}
+
+#product-page .product-photos {
+  width: 45%;
+}
+
+#product-page .product-photos img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+
+}
+
+#product-page .product-photos div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+#product-page .product-photos div img {
+  width: 31%;
+  height: auto;
+
+  border-radius: 8px;
+}
+
+#product-page .product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#product-page .product-info h2 {
+  font-size: 1.5rem;
+  color: #da3a5f;
+  margin-bottom: 20px;
+
+}
+
+#product-page .product-info p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+#product-page .order-btn {
+  align-self: flex-end;
+  margin-top: auto;
+  display: inline-block;
+  text-decoration: none;
+  background: #e8a5b2;
+  color: #241e1a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 40px;
+
+  border-radius: 6px;
+}
+
+#product-page .order-btn:hover {
+  background: #da3a5f;
+  color: #fff;
+}
+
+@media(max-width: 850px) {
+  main#product-page section {
+    gap: 20px;
+    padding: 18px;
+
+  }
+
+
+  #product-page .product-photos {
+    width: 46%;
+  }
+
+  #product-page .product-photos div img {
+    height: auto;
+  }
+}
+
+@media(max-width: 600px) {
+  main#product-page section {
+    flex-direction: column;
+    gap: 18px;
+    padding: 16px;
+  }
+
+  #product-page .product-photos {
+    width: 100%;
+  }
+
+
+
+  #product-page .product-photos div img {
+    height: auto;
+  }
+}
+
+
+/* Contact page */
+main#contact-page {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+#contact-page .contact-form {
+  flex: 2;
+  padding: 24px;
+  background-color: #fffdf9;
+  border: 1px solid #d6cbb9;
+  border-radius: 14px;
+
+
+}
+
+#contact-page .contact-info {
+  flex: 1 ;
+  display: flex;
+  flex-direction: column;
+  background-color: #e06c88;
+  gap: 15px;
+}
+
+#contact-page .contact-info section {
+  flex: none;
+  width: 100%;
+  padding: 25px;
+
+  background-color: #fffdf9;
+  border: 1px solid #d6cbb9;
+  border-radius: 14px;
+
+}
+
+
+#contact-page h1, #contact-page h2 {
+  font-family: "Montserrat Alternates", sans-serif;
+  color: #e06c88;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+#contact-page h1 {
+  font-size: 2rem;
+}
+
+#contact-page h2 {
+  font-size: 1.5rem;
+}
+
+
+#contact-page h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  color: #241e1a;
+}
+
+#contact-page p {
+  font-size: 1rem;
+  line-height: 2;
+  margin-bottom: 14px;
+}
+
+#contact-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+
+}
+
+#contact-page label,
+#contact-page .form-label {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #241e1a;
+  margin-bottom: 0;
+}
+
+#contact-page .neck-sizes p {
+  margin-bottom: 6px;
+}
+
+#contact-page .neck-sizes input[type="radio"] {
+  width: auto;
+  margin: 0 6px 0 0;
+  padding: 0;
+
+}
+
+#contact-page .neck-sizes label {
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.92rem;
+  font-weight: normal;
+}
+
+
+#contact-page input[type="text"],
+#contact-page input[type="email"],
+#contact-page input[type="tel"],
+#contact-page select,
+
+#contact-page textarea {
+
+  width: 100%;
+  padding: 10px 12px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  color: #241e1a;
+  background-color: #ffffff;
+  border: 1px solid #c8baa6;
+  border-radius: 6px;
+  margin-bottom: 6px;
+
+
+}
+
+
+#contact-page button[type="submit"] {
+  align-self: flex-end;
+  background: #e8a5b2;
+  color: #241e1a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+
+}
+
+
+#contact-page button[type="submit"]:hover {
+  background: #da3a5f;
+  color: #fff;
+
+}
+
+@media(max-width: 850px) {
+  main#contact-page {
+    flex-direction: column;
+    
+    gap: 18px;
+  }
+
+
+  #contact-page .contact-form,
+  #contact-page .contact-info section {
+    padding: 20px;
+  }
+}
+
+@media(max-width: 600px) {
+  #contact-page .contact-form,
+  #contact-page .contact-info section {
+    padding: 16px;
+  }
+
+  #contact-page button[type="submit"] {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+
+
+/* About page */
+main#about-page {
+  display: block;
+}
+
+main#about-page section {
+  flex: none;
+  width: 100%;
+  border-radius: 10px;
+
+}
+
+
+#about-page .about-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  background-color: #fce4ea;
+  border: 1px solid #f2c2cc;
+}
+
+#about-page .about-banner div {
+  flex: 1;
+}
+
+
+#about-page .about-banner h1 {
+  font-size: 2rem;
+  color: #da3a5f;
+  margin-bottom: 10px;
+
+}
+
+#about-page .about-banner h2 {
+  font-size: 1.25rem;
+  color: #da3a5f;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+#about-page .about-banner p {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin-bottom: 5px;
+}
+
+#about-page .about-banner img {
+  width: 28%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+
+#about-page .about-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  margin-bottom: 5px;
+  background-color: transparent;
+  border: none;
+}
+
+
+
+#about-page .about-item img {
+  width: 180px;
+  height: 140px;
+  display: block;
+  border-radius: 8px;
+}
+
+
+#about-page .about-item div {
+  flex: 1;
+}
+
+
+#about-page .about-item h2 {
+  font-size: 1.2rem;
+  color: #da3a5f;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+#about-page .about-item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media(max-width: 850px) {
+  #about-page .about-banner {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  #about-page .about-banner img {
+    width: 40%;
+  }
+
+
+  #about-page .about-banner h1 {
+    font-size: 1.7rem;
+  }
+}
+
+@media(max-width: 600px) {
+  #about-page .about-banner {
+    flex-direction: column;
+    
+    padding: 16px;
+    gap: 16px;
+  }
+
+  
+  #about-page .about-banner img {
+    width: 100%;
+  }
+
+  #about-page .about-item {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 0;
+  }
+
+  #about-page .about-item img {
+    width: 100%;
+    height: auto;
+  }
+}

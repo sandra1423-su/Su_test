@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--HSINYU SU-->
+<title>Contact -- Fur & Flair</title>
+<link rel="stylesheet" href="mainstyle.css">
+</head>
+
+<body>
+
+<nav>
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fur & Flair Logo">
+    </a>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+
+<main id="contact-page">
+    <section class="contact-form">
+        <h1>Contact & Order Inquiry</h1>
+        <p>Have a question about sizing, custom orders, or collars? Send a message below.</p>
+
+
+        <form action="#" method="post" autocomplete="on">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="fname" placeholder="Your name" required>
+
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="phone">Phone (Optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+
+            <label for="inquiry">Inquiry Type</label>
+
+            
+            <select id="inquiry" name="inquiry">
+                <option value="order">Order Request</option>
+                <option value="question">General Question</option>
+                <option value="sizing">Sizing Help</option>
+
+            </select>
+
+            <label for="style">Collar Style</label>
+            <select id="style" name="style">
+                <option value="classic">Sapphire & Rose Accent Collar</option>
+                <option value="hardware">Crimson Stud & Crystal Collar</option>
+                <option value="rescue">Leopard Crystal Ring Collar</option>
+
+
+            </select>
+
+
+            <p class="form-label">Neck Size</p>
+            <div class="neck-sizes">
+                <p><input type="radio" id="xs" name="size" value="XS 8-11in"> <label for="xs">XS (8–11" — Chihuahua, Yorkie, Pomeranian)</label></p>
+                <p><input type="radio" id="s" name="size" value="S 10-14in"> <label for="s">S (10–14" — Poodle, Shih Tzu, Dachshund)</label></p>
+                <p><input type="radio" id="m" name="size" value="M 13-18in"> <label for="m">M (13–18" — Beagle, French Bulldog, Corgi)</label></p>
+                <p><input type="radio" id="l" name="size" value="L 16-21in"> <label for="l">L (16–21" — Labrador, Golden Retriever, Collie)</label></p>
+                <p><input type="radio" id="xlxxl" name="size" value="XL-XXL 19-30in"> <label for="xlxxl">XL–XXL (19–30" — Husky, Shepherd, Great Dane)</label></p>
+            </div>
+
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Pet size or message..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <section class="contact-info">
+        <section>
+            <h2>Fur & Flair Contact Details</h2>
+            <p><strong>Location:</strong> Cypress, Texas</p>
+
+            <p><strong>Email:</strong> hello@furandflair.com</p>
+        </section>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <h3>How do I pick a neck size?</h3>
+            <p>Measure around the middle of your pet's neck and leave room for two fingers.</p>
+
+            <h3>Do you take custom or small-batch orders?</h3>
+            <p>Yes, reach out with your inquiry type and neck size to check availability.</p>
+        </section>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+    <p>Designed by Hsinyu Su | Copyright &copy; Fur & Flair 2026 | IMED-1316: Instructor Juan Primo</p>
+</footer>
+
+</body>
+</html>
